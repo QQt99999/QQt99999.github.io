@@ -33,7 +33,10 @@
     background:linear-gradient(135deg,var(--accent),var(--accent2));
     -webkit-background-clip:text;background-clip:text;color:transparent;
     margin:0 0 8px;user-select:none;
+    animation:floaty 4.5s ease-in-out infinite;
   }
+  @keyframes floaty{50%{transform:translateY(-12px)}}
+  @media (prefers-reduced-motion:reduce){.code{animation:none}}
   h1{font-size:22px;margin:0 0 12px;letter-spacing:-.01em}
   p{color:var(--dim);margin:0 0 30px;font-size:15px}
   .btns{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
